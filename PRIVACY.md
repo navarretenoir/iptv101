@@ -1,7 +1,7 @@
 # Política de Privacidad — IPTV 101
 
 **Última actualización:** 23 de noviembre de 2026  
-**Responsable:** Javiera Navarrete Arias (<navarrete.noir@gmail.com>)  
+**Responsable:** Javiera Navarrete (<navarrete.noir@gmail.com>)  
 **Repositorio:** [https://github.com/navarretenoir/iptv101](https://github.com/navarretenoir/iptv101)
 
 ---
